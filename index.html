@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 22nd Birthday Nour 🎉💖</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap');
+        
+        body { font-family: 'Cairo', sans-serif; }
+        
+        .landing {
+            background: linear-gradient(135deg, #db2777 0%, #f472b6 50%, #67e8f9 100%);
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .balloon { 
+            position: absolute; 
+            font-size: 4.8rem; 
+            animation: float 8s infinite ease-in-out; 
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(130vh) rotate(0deg); }
+            100% { transform: translateY(-130vh) rotate(720deg); }
+        }
+
+        .photo-frame {
+            transition: all 0.8s cubic-bezier(0.34, 1.56, 0.64, 1);
+            position: relative;
+        }
+        .photo-frame:hover {
+            transform: scale(1.12) rotate(6deg);
+        }
+        .photo-frame::after {
+            content: '🎉';
+            position: absolute;
+            font-size: 3.8rem;
+            top: -30px;
+            right: -25px;
+            animation: spin 4s linear infinite;
+        }
+        @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+        .heart { animation: heartbeat 1.4s infinite; }
+        @keyframes heartbeat { 0%,100% { transform: scale(1); } 50% { transform: scale(1.45); } }
+
+        #main > div {
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- الصفحة الأولى -->
+<div id="landing" class="landing">
+    <div class="text-center z-10 px-6">
+
+        <div class="flex justify-center gap-8 mb-10 flex-wrap">
+            <span class="balloon" style="animation-delay:0.7s">🎈</span>
+            <span class="balloon" style="animation-delay:0.7s;">🎂</span>
+            <span class="balloon" style="animation-delay:1.4s;">🌸</span>
+            <span class="balloon" style="animation-delay:2.1s;">💖</span>
+            <span class="balloon" style="animation-delay:2.1s;">💻</span>
+            <span class="balloon" style="animation-delay:2.1s;">🕯️</span>
+        </div>
+        
+        <h1 class="text-6xl md:text-7xl font-black text-white drop-shadow-2xl mb-2">نور</h1>
+        <p class="text-4xl text-white font-bold">الي من يضوئ حياتي بنوره 💕</p>
+        
+        <div class="bg-white/95 backdrop-blur-md rounded-3xl p-12 shadow-2xl max-w-lg mx-auto mt-12">
+            <p class="text-3xl font-bold text-pink-600 mb-8">صنع بكل حب ليك 💖</p>
+            
+            <button onclick="enterWebsite()" 
+                    class="bg-gradient-to-r from-pink-600 via-rose-500 to-pink-500 text-white text-3xl font-bold px-16 py-7 rounded-3xl shadow-xl flex items-center gap-4 mx-auto hover:scale-110 transition-all">
+                <span>افتح الهدية </span>
+                <i class="fas fa-gift text-4xl"></i>
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<!-- الصفحة الرئيسية -->
+<div id="main" class="hidden min-h-screen bg-gradient-to-br from-pink-50 via-rose-50 to-cyan-50 py-12">
+
+    <!-- ✨ بالونات في الصفحة الأساسية -->
+    <span class="balloon">🎈</span>
+    <span class="balloon">💖</span>
+    <span class="balloon">🌸</span>
+    <span class="balloon">✨</span>
+    <span class="balloon">🎂</span>
+
+    <div class="max-w-5xl mx-auto px-6 text-center">
+
+        <h1 class="text-6xl md:text-7xl font-black bg-gradient-to-r from-pink-600 via-rose-500 to-cyan-500 bg-clip-text text-transparent mb-2">
+            Happy 22nd Birthday
+        </h1>
+        <h2 class="text-5xl font-bold text-pink-700">🌸 To My Hero 🌸</h2>
+
+        <!-- الصور -->
+        <div class="flex flex-col md:flex-row items-center justify-center gap-12 my-16">
+
+            <div class="photo-frame bg-white p-6 rounded-3xl shadow-2xl">
+                <div class="w-72 h-72 bg-gray-200 rounded-3xl overflow-hidden border-8 border-pink-300">
+                    <img src="assets\IMG-20260501-WA0370.jpg" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <div class="text-7xl text-pink-400 flex flex-col items-center">
+                <i class="fas fa-heart heart"></i>
+                <div class="h-32 w-0.5 bg-gradient-to-b from-transparent via-pink-400 to-transparent my-6"></div>
+                <i class="fas fa-arrow-down"></i>
+            </div>
+
+            <div class="photo-frame bg-white p-6 rounded-3xl shadow-2xl">
+                <div class="w-72 h-72 bg-gray-200 rounded-3xl overflow-hidden border-8 border-cyan-300">
+                    <img src="assets\IMG-20260227-WA0219.jpg" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- الرسالة -->
+        <div class="bg-white/90 backdrop-blur-xl rounded-3xl p-12 shadow-2xl max-w-3xl mx-auto">
+
+            <span class="text-pink-600 font-bold text-4xl block mt-8">
+                كل سنة وأنت نور الدنيا يا نور💖🎉
+            </span>
+
+            <p class="text-3xl leading-relaxed text-gray-700 font-medium">
+                <br><br>
+                22 سنة مليانة إنجاز وذكاء وطموح.<br>
+                من مهندس بيبني عالم رقمي كامل، 
+                لشخص بيملي حياتي سعادة وفخر كل يوم.<br><br>
+
+                فخورة اني كنت جزء من رحلتك الفتره اللي فاتت <br>
+                💖 واتمنى ابقى جزء من حياتك الجاية<br><br>
+
+                كل سنة وأنت أقوى وأنجح وأسعد..<br>
+                وبحب أكون دايماً جنبك في كل لحظة .<br><br>
+
+                <span class="text-pink-600 font-bold text-4xl block mt-8">
+                    💖نورك مالي قلبي حياة💖
+                </span>
+            </p>
+
+        </div>
+
+        <div class="mt-16 text-6xl flex justify-center gap-8 flex-wrap">
+            🎂 🎈 🎁 🕯️ 🌟 💻 🍰
+        </div>
+
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<script>
+function enterWebsite() {
+    document.getElementById('landing').classList.add('hidden');
+    document.getElementById('main').classList.remove('hidden');
+
+    const colors = ['#db2777', '#f472b6', '#67e8f9', '#ec4899'];
+    let count = 0;
+
+    const interval = setInterval(() => {
+        confetti({ particleCount: 90, spread: 75, origin: { y: 0.6 }, colors });
+        if (++count > 12) clearInterval(interval);
+    }, 200);
+}
+
+/* ✨ عشوائية البالونات */
+document.querySelectorAll('.balloon').forEach(el => {
+    const randomDelay = Math.random() * 5;
+    const randomDuration = 6 + Math.random() * 4;
+
+    el.style.animationDelay = `-${randomDelay}s`;
+    el.style.animationDuration = `${randomDuration}s`;
+    el.style.left = Math.random() * 100 + "vw";
+});
+</script>
+
+</body>
+</html>
